@@ -1,0 +1,5 @@
+﻿First Name: Hashir
+Last Name: Meraj
+Email: hashir.meraj@example.com
+Gender (Male) selected: True
+Mobile Number: 0300123456
